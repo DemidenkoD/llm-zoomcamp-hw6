@@ -1,0 +1,20 @@
+# put your configuration values here
+
+[runtime]
+log_level="INFO"  # the system log level of dlt
+http_show_error_body = true
+workspace_id = "647cd0a5-2e2a-4c53-b0d6-8e9a5ea84c03"
+organization_id = "41f8a14c-8ade-4041-bc89-bf3510592323"
+
+[sources.logfire]
+base_url = "https://logfire-us.pydantic.dev/"
+# use the dlthub_telemetry setting to enable/disable anonymous usage data reporting, see https://dlthub.com/docs/reference/telemetry
+dlthub_telemetry = true
+
+[normalize.parquet_normalizer]
+# emit _dlt_load_id for arrow/parquet data
+add_dlt_load_id = true
+
+[workspace.settings]
+name = "My Workspace"
+
